@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ClientSide/ClientSide.csproj" Id="60dcf8a6-b762-4757-af6b-77d121a5b610" />
+  <Project Path="ServerSide/ServerSide.csproj" />
+  <Project Path="StringRatioCalculatorLib/StringRatioCalculatorLib.csproj" />
+</Solution>

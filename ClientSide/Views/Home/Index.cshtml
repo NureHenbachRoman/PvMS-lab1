@@ -1,0 +1,21 @@
+﻿@{
+    ViewData["Title"] = "Головна";
+}
+
+<h2>Аналіз рядка (Варіант 10)</h2>
+
+<form method="post" asp-action="ChangeString">
+    <label for="input">Введіть рядок для підрахунку співвідношення символів до пробілів:</label>
+    <br />
+    <input type="text" id="input" name="input" class="form-control" required />
+    <br /><br />
+    <button type="submit" class="btn btn-primary">Обробити</button>
+</form>
+
+<hr />
+
+@if (ViewBag.Result != null)
+{
+    <h3>Результат:</h3>
+    <p><strong>@ViewBag.Result</strong></p>
+}
